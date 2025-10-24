@@ -1,0 +1,49 @@
+﻿@model MyWebsite.Models.Person
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to My Website</h1>
+
+    @if (Model != null)
+    {
+        <div class="mt-5">
+            <h2>@Model.Name</h2>
+            <p class="lead">@Model.Description</p>
+            @* <p>Member since: @Model.CreatedDate.ToString("MMMM dd, yyyy")</p> *@
+        </div>
+    }
+    else
+    {
+        <div class="mt-5">
+            <h2>Welcome</h2>
+            <p class="lead">This is a sample website demonstrating database connectivity with C# .NET</p>
+        </div>
+    }
+
+    <div class="mt-4">
+        <p>Explore the "About Me" page to learn more about me and my skills.</p>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-6">
+        <h3>Features</h3>
+        <ul>
+            <li>Database connectivity with Entity Framework</li>
+            <li>C# .NET MVC framework</li>
+            <li>Responsive design</li>
+            <li>Modern web development practices</li>
+        </ul>
+    </div>
+    <div class="col-md-6">
+        <h3>Technology Stack</h3>
+        <ul>
+            <li>C# .NET 6.0+</li>
+            <li>Entity Framework Core</li>
+            <li>SQL Server</li>
+            <li>HTML5 & CSS3</li>
+        </ul>
+    </div>
+</div>

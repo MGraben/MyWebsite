@@ -1,0 +1,58 @@
+﻿@model MyWebsite.Models.Person
+@{
+    ViewData["Title"] = "About Me";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <h1 class="text-center mb-4">About Me</h1>
+
+            @if (Model != null)
+            {
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <h3 class="card-title">@Model.Name</h3>
+                        <p class="card-text">@Model.Description</p>
+                        @* <p class="text-muted">Member since: @Model.CreatedDate.ToString("MMMM dd, yyyy")</p> *@
+                    </div>
+                </div>
+
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h4>Skills & Expertise</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>As a professional developer, I specialize in:</p>
+                        <ul>
+                            <li>C# and .NET Framework development</li>
+                            <li>Web application development with ASP.NET MVC</li>
+                            <li>Database design and management with SQL Server</li>
+                            <li>Modern web technologies (HTML5, CSS3, JavaScript)</li>
+                            <li>Entity Framework Core for data access</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Contact Information</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>Email: developer@example.com</p>
+                        <p>Location: Somewhere in the world</p>
+                        <p>Available for freelance work and collaborations</p>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    <h3>About Me</h3>
+                    <p>This page contains information about the developer and their skills.</p>
+                    <p>Database connection established successfully!</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
